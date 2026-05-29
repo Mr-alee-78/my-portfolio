@@ -1,0 +1,6 @@
+{
+  "name": "MERN Maestro Portfolio",
+  "description": "A stunning, high-performance portfolio for a MERN stack developer featuring motion animations and an AI-powered assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
